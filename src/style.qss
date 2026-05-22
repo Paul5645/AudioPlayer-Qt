@@ -1,0 +1,118 @@
+/* === Основные цвета === */
+QMainWindow, QWidget {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
+
+/* === Список треков === */
+QListWidget {
+    background-color: #181825;
+    border: 1px solid #313244;
+    border-radius: 8px;
+    padding: 4px;
+    font-size: 10pt;
+    outline: none;
+}
+QListWidget::item {
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin: 1px 2px;
+}
+QListWidget::item:hover {
+    background-color: #313244;
+}
+QListWidget::item:selected {
+    background-color: #45475a;
+    color: #cba6f7;
+    font-weight: bold;
+}
+QListWidget::item:alternate {
+    background-color: #1e1e2e;
+}
+
+/* === Кнопки === */
+QPushButton {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 10px;
+    padding: 6px 14px;
+}
+QPushButton:hover {
+    background-color: #45475a;
+    border-color: #585b70;
+}
+QPushButton:pressed {
+    background-color: #585b70;
+}
+QPushButton:checked {
+    background-color: #7f5caa;
+    color: #1e1e2e;
+    border-color: #cba6f7;
+}
+
+/* === Кнопка "Открыть папку" === */
+QPushButton#openFolderBtn {
+    background-color: #45475a;
+    font-size: 10pt;
+    font-weight: bold;
+}
+QPushButton#openFolderBtn:hover {
+    background-color: #585b70;
+}
+
+/* === Слайдеры === */
+QSlider::groove:horizontal {
+    background: #313244;
+    height: 6px;
+    border-radius: 3px;
+}
+QSlider::handle:horizontal {
+    background: #cba6f7;
+    width: 14px;
+    height: 14px;
+    margin: -5px 0;
+    border-radius: 7px;
+}
+QSlider::handle:horizontal:hover {
+    background: #f5c2e7;
+    width: 16px;
+    height: 16px;
+    margin: -6px 0;
+    border-radius: 8px;
+}
+QSlider::sub-page:horizontal {
+    background: #cba6f7;
+    border-radius: 3px;
+}
+
+/* === Метки === */
+QLabel {
+    color: #bac2de;
+}
+QLabel#trackNameLabel {
+    color: #cba6f7;
+    font-size: 11pt;
+}
+QLabel#timeLabel {
+    color: #a6adc8;
+    font-size: 9pt;
+}
+
+/* === Скроллбар === */
+QScrollBar:vertical {
+    background: #181825;
+    width: 8px;
+    border-radius: 4px;
+}
+QScrollBar::handle:vertical {
+    background: #45475a;
+    min-height: 30px;
+    border-radius: 4px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #585b70;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}

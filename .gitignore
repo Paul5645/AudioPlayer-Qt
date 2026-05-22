@@ -1,0 +1,22 @@
+# Build directories
+build/
+bin/
+lib/
+
+# Qt / Creator files
+*.user
+*.user.*
+CMakeLists.txt.user
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+
+# OS generated files
+.DS_Store
+Thumbs.db

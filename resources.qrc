@@ -1,0 +1,18 @@
+<!DOCTYPE RCC><RCC version="1.0">
+    <qresource prefix="/icons">
+        <file alias="app_icon.ico">src/app_icon.ico</file>
+        <file alias="play.svg">src/icons/play.svg</file>
+        <file alias="pause.svg">src/icons/pause.svg</file>
+        <file alias="stop.svg">src/icons/stop.svg</file>
+        <file alias="prev.svg">src/icons/prev.svg</file>
+        <file alias="next.svg">src/icons/next.svg</file>
+        <file alias="volume.svg">src/icons/volume.svg</file>
+        <file alias="mute.svg">src/icons/mute.svg</file>
+        <file alias="repeat.svg">src/icons/repeat.svg</file>
+        <file alias="shuffle.svg">src/icons/shuffle.svg</file>
+        <file alias="open.svg">src/icons/open.svg</file>
+    </qresource>
+    <qresource prefix="/styles">
+        <file alias="style.qss">src/style.qss</file>
+    </qresource>
+</RCC>
